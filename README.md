@@ -40,5 +40,5 @@ Other services consume it to keep local projections.
 .\mvnw.cmd spring-boot:run
 ```
 
-Configuration defaults point to the Docker infrastructure (`localhost:27017` MongoDB replica set,
+Configuration defaults point to the Docker infrastructure (`localhost:27018` MongoDB replica set,
 `localhost:9092` Kafka, `localhost:6379` Redis). The Config Server (`bank-config-repo`) can override them.
